@@ -1,0 +1,8 @@
+torch
+torchvision
+wandb
+tqdm
+torchinfo
+matplotlib
+seaborn
+scikit-learn
