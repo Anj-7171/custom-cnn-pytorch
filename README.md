@@ -218,8 +218,6 @@ Through this project, the following concepts were explored:
 
 **Anjana Nair**
 
-GitHub: :contentReference[oaicite:0]{index=0}
-
 ---
 
 ## License
