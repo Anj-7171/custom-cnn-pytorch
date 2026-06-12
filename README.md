@@ -169,17 +169,6 @@ Confidence: 98.4%
 
 ---
 
-## Results
-
-| Metric | Score |
-|----------|----------|
-| Training Accuracy | XX% |
-| Validation Accuracy | XX% |
-| Test Accuracy | XX% |
-
-Replace the values above with your experimental results.
-
----
 
 ## Applications
 
