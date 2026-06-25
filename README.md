@@ -138,6 +138,8 @@ Metrics reported include:
 - Confusion Matrix
 - Classification Report
 
+<img width="789" height="490" alt="image" src="https://github.com/user-attachments/assets/9a963c60-67f9-4aad-b6b6-414a44679ebf" />
+
 ---
 
 ## Inference
